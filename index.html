@@ -3,69 +3,516 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sito in Allestimento | Test URL</title>
+    <title>Antonio Rota — Progetti</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+
     <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f7f6;
+        /* ── RESET ── */
+        *, *::before, *::after {
+            box-sizing: border-box;
             margin: 0;
+            padding: 0;
+        }
+
+        /* ── PAGE ── */
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: #EDEEF2;
+            min-height: 100vh;
             display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            color: #333;
+            flex-direction: column;
         }
-        .container {
+
+        /* ── PAGE HEADER ── */
+        .page-header {
             text-align: center;
-            background: white;
-            padding: 3rem;
-            border-radius: 15px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-            max-width: 500px;
+            padding: 5rem 1rem 3.5rem;
         }
-        h1 {
-            color: #2c3e50;
-            margin-bottom: 10px;
+
+        .page-header h1 {
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            font-weight: 700;
+            color: #111827;
+            letter-spacing: -0.5px;
         }
-        p {
-            font-size: 1.1rem;
-            line-height: 1.6;
-            color: #7f8c8d;
+
+        .page-header p {
+            margin-top: 0.6rem;
+            font-size: 1rem;
+            color: #6B7280;
+            font-weight: 400;
         }
-        .status-badge {
-            display: inline-block;
-            background-color: #27ae60;
-            color: white;
-            padding: 5px 15px;
-            border-radius: 20px;
-            font-weight: bold;
-            margin-bottom: 20px;
+
+        /* ── STACK ── */
+        .cards-grid {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+            padding: 0 2rem 5rem;
+            max-width: 860px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* ── CARD BASE — horizontal ── */
+        .card {
+            width: 100%;
+            border-radius: 22px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: row;          /* header left, body right */
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.09);
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 40px rgba(0, 0, 0, 0.14);
+        }
+
+        /* ── FOOTER ── */
+        footer {
+            text-align: center;
+            padding: 1.75rem 1rem;
+            font-size: 0.82rem;
+            color: #9CA3AF;
+            letter-spacing: 0.2px;
+        }
+
+
+        /* ══════════════════════════════════════════════
+           CARD 1 — CALCOLO STRAORDINARIO
+        ══════════════════════════════════════════════ */
+        .card-calcolo {
+            font-family: 'Inter', sans-serif;
+            background: #FFFFFF;
+        }
+
+        .card-calcolo .card-header {
+            background: linear-gradient(160deg, #1A237E 0%, #3F51B5 60%, #5C6BC0 100%);
+            padding: 2rem 1.6rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.5rem;
+            min-width: 230px;
+            width: 230px;
+            flex-shrink: 0;
+        }
+
+        .card-calcolo .card-icon {
+            font-size: 2rem;
+            line-height: 1;
+        }
+
+        .card-calcolo .card-type {
+            font-family: 'Roboto Mono', monospace;
+            font-size: 0.65rem;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            color: #90CAF9;
             text-transform: uppercase;
-            font-size: 0.8rem;
         }
-        .footer {
-            margin-top: 30px;
-            font-size: 0.9rem;
-            color: #bdc3c7;
+
+        .card-calcolo .card-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #FFFFFF;
+            line-height: 1.25;
+        }
+
+        .card-calcolo .card-body {
+            padding: 1.6rem 1.8rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: #FFFFFF;
+        }
+
+        .card-calcolo .card-description {
+            font-size: 0.92rem;
+            color: #555E6E;
+            line-height: 1.65;
+            flex: 1;
+        }
+
+        .card-calcolo .card-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin: 1.1rem 0 1.25rem;
+        }
+
+        .card-calcolo .tag {
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.22rem 0.6rem;
+            border-radius: 20px;
+        }
+
+        .card-calcolo .tag-extra   { background: #EEF2FF; color: #3F51B5; }
+        .card-calcolo .tag-ferie   { background: #F3E5F5; color: #7B1FA2; }
+        .card-calcolo .tag-malattia{ background: #FFF3E0; color: #E65100; }
+
+        .card-calcolo .card-actions {
+            display: flex;
+            gap: 0.65rem;
+        }
+
+        .card-calcolo .btn-play {
+            flex: 1;
+            background: #2196F3;
+            color: #fff;
+            border: none;
+            padding: 0.72rem 0.9rem;
+            border-radius: 11px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.86rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            transition: background 0.15s;
+        }
+
+        .card-calcolo .btn-play:hover { background: #1976D2; }
+
+        .card-calcolo .btn-site {
+            background: transparent;
+            color: #3F51B5;
+            border: 1.5px solid #3F51B5;
+            padding: 0.72rem 0.9rem;
+            border-radius: 11px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.86rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            transition: background 0.15s, color 0.15s;
+            white-space: nowrap;
+        }
+
+        .card-calcolo .btn-site:hover {
+            background: #3F51B5;
+            color: #fff;
+        }
+
+
+        /* ══════════════════════════════════════════════
+           CARD 2 — ?????? (COMING SOON)
+        ══════════════════════════════════════════════ */
+        .card-coming {
+            font-family: 'Lexend', sans-serif;
+            background: #EAE7E2;
+        }
+
+        .card-coming .card-header {
+            background: linear-gradient(160deg, #1B2250 0%, #252B5E 100%);
+            padding: 2rem 1.6rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.55rem;
+            min-width: 230px;
+            width: 230px;
+            flex-shrink: 0;
+        }
+
+        .card-coming .card-icon {
+            font-size: 2rem;
+            line-height: 1;
+        }
+
+        .card-coming .card-title {
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: #8BAFC4;
+            letter-spacing: 5px;
+            font-family: 'Lexend', sans-serif;
+        }
+
+        .card-coming .card-badge {
+            align-self: flex-start;
+            font-size: 0.65rem;
+            font-weight: 500;
+            color: #A8C5A0;
+            background: rgba(168, 197, 160, 0.15);
+            border: 1px solid rgba(168, 197, 160, 0.35);
+            padding: 0.22rem 0.65rem;
+            border-radius: 20px;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+        }
+
+        .card-coming .card-body {
+            padding: 1.6rem 1.8rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: #EAE7E2;
+        }
+
+        .card-coming .card-description {
+            font-size: 0.92rem;
+            font-weight: 400;
+            color: #5C6273;
+            line-height: 1.68;
+            flex: 1;
+        }
+
+        .card-coming .card-hint {
+            font-size: 0.77rem;
+            font-weight: 400;
+            color: #8E9196;
+            margin-top: 0.8rem;
+            font-style: italic;
+        }
+
+        .card-coming .btn-coming {
+            margin-top: 1.4rem;
+            width: 100%;
+            background: rgba(139, 175, 196, 0.5);
+            color: #2D3142;
+            border: none;
+            padding: 0.75rem 1rem;
+            border-radius: 11px;
+            font-family: 'Lexend', sans-serif;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: not-allowed;
+            text-align: center;
+            letter-spacing: 0.5px;
+            opacity: 0.75;
+        }
+
+
+        /* ══════════════════════════════════════════════
+           CARD 3 — 0WEB
+        ══════════════════════════════════════════════ */
+        .card-0web {
+            font-family: 'Inter', sans-serif;
+            background: #1E293B;
+        }
+
+        .card-0web .card-header {
+            background: #0F172A;
+            padding: 2rem 1.6rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.5rem;
+            border-right: 1px solid #334155;
+            border-bottom: none;
+            min-width: 230px;
+            width: 230px;
+            flex-shrink: 0;
+        }
+
+        .card-0web .card-logo {
+            font-size: 2.2rem;
+            font-weight: 800;
+            line-height: 1;
+            letter-spacing: -1px;
+        }
+
+        .card-0web .card-logo .ch-zero { color: #F97316; }
+        .card-0web .card-logo .ch-web  { color: #3B82F6; }
+
+        .card-0web .card-tagline {
+            font-size: 0.65rem;
+            font-weight: 500;
+            color: #64748B;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .card-0web .card-body {
+            padding: 1.6rem 1.8rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: #1E293B;
+        }
+
+        .card-0web .card-description {
+            font-size: 0.92rem;
+            color: #CBD5E1;
+            line-height: 1.65;
+            flex: 1;
+        }
+
+        .card-0web .hl-o    { color: #3B82F6; font-weight: 600; }
+        .card-0web .hl-zero { color: #F97316; font-weight: 600; }
+
+        .card-0web .card-demo {
+            background: #0F172A;
+            border: 1px solid #334155;
+            border-radius: 9px;
+            padding: 0.6rem 1.1rem;
+            margin: 1.1rem 0 1.3rem;
+            font-family: 'Roboto Mono', monospace;
+            font-size: 0.82rem;
+            color: #94A3B8;
+            display: flex;
+            gap: 1.2rem;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card-0web .btn-visit {
+            background: #3B82F6;
+            color: #fff;
+            border: none;
+            padding: 0.75rem 1rem;
+            border-radius: 11px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            display: block;
+            transition: background 0.15s;
+        }
+
+        .card-0web .btn-visit:hover { background: #2563EB; }
+
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 620px) {
+            .page-header { padding: 3rem 1rem 2rem; }
+            .cards-grid  { gap: 1.25rem; padding: 0 1rem 3.5rem; }
+
+            /* stack vertically on mobile */
+            .card { flex-direction: column; }
+
+            .card-calcolo .card-header,
+            .card-coming  .card-header,
+            .card-0web    .card-header {
+                width: 100%;
+                min-width: unset;
+                padding: 1.5rem 1.4rem 1.3rem;
+            }
+
+            .card-0web .card-header {
+                border-right: none;
+                border-bottom: 1px solid #334155;
+            }
+
+            .card-calcolo .card-body,
+            .card-coming  .card-body,
+            .card-0web    .card-body {
+                padding: 1.3rem 1.4rem 1.5rem;
+            }
+
+            .card-calcolo .card-actions { flex-direction: column; }
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <div class="status-badge">Online</div>
-        <h1>Funziona!</h1>
-        <p>Se stai vedendo questa pagina, significa che la configurazione del tuo dominio e dell'hosting è avvenuta correttamente.</p>
-        <p>Il file <strong>index.html</strong> è stato caricato con successo.</p>
-        
-        <div class="footer">
-            &copy; <span id="year"></span> - Il Tuo Progetto Web
-        </div>
-    </div>
+    <header class="page-header">
+        <h1>I Miei Progetti</h1>
+        <p>App e siti web sviluppati da Antonio Rota</p>
+    </header>
 
-    <script>
-        // Imposta l'anno corrente automaticamente
-        document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
+    <main class="cards-grid">
+
+        <!-- ══════ CARD 1 — CALCOLO STRAORDINARIO ══════ -->
+        <article class="card card-calcolo">
+            <div class="card-header">
+                <span class="card-icon">⏱️</span>
+                <span class="card-type">Android App</span>
+                <h2 class="card-title">Calcolo Straordinario</h2>
+            </div>
+            <div class="card-body">
+                <p class="card-description">
+                    Tieni traccia delle ore di straordinario, ferie e malattia in modo semplice e preciso.
+                    Registra ogni giorno, calcola i totali e monitora il tuo lavoro extra direttamente dallo smartphone.
+                </p>
+                <div class="card-tags">
+                    <span class="tag tag-extra">Straordinario</span>
+                    <span class="tag tag-ferie">Ferie</span>
+                    <span class="tag tag-malattia">Malattia</span>
+                </div>
+                <div class="card-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.calcolostraordinario.app"
+                       target="_blank" rel="noopener noreferrer" class="btn-play">
+                        ▶&nbsp;Google Play
+                    </a>
+                    <a href="https://r00kie7.github.io/calcolostraordinario/"
+                       target="_blank" rel="noopener noreferrer" class="btn-site">
+                        🌐&nbsp;Sito
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <!-- ══════ CARD 2 — ?????? COMING SOON ══════ -->
+        <article class="card card-coming">
+            <div class="card-header">
+                <span class="card-icon">🔭</span>
+                <h2 class="card-title">??????</h2>
+                <span class="card-badge">In arrivo</span>
+            </div>
+            <div class="card-body">
+                <p class="card-description">
+                    Qualcosa di nuovo sta arrivando. Questa app è attualmente in fase di sviluppo
+                    e sarà pubblicata a breve. Resta aggiornato per scoprire di cosa si tratta!
+                </p>
+                <p class="card-hint">Dettagli rivelati prossimamente…</p>
+                <button class="btn-coming" disabled>Coming Soon</button>
+            </div>
+        </article>
+
+        <!-- ══════ CARD 3 — 0WEB ══════ -->
+        <article class="card card-0web">
+            <div class="card-header">
+                <div class="card-logo">
+                    <span class="ch-zero">0</span><span class="ch-web">web</span>
+                </div>
+                <span class="card-tagline">Web Tool</span>
+            </div>
+            <div class="card-body">
+                <p class="card-description">
+                    Non confondere più la lettera <span class="hl-o">O</span> con il numero
+                    <span class="hl-zero">0</span>. 0web ti permette di identificare in modo univoco
+                    ogni carattere in password, username e qualsiasi testo.
+                </p>
+                <div class="card-demo">
+                    <span><span class="hl-o">O</span>&nbsp;Lettera O</span>
+                    <span>·</span>
+                    <span><span class="hl-zero">0</span>&nbsp;Numero 0</span>
+                </div>
+                <a href="https://r00kie7.github.io/0web/"
+                   target="_blank" rel="noopener noreferrer" class="btn-visit">
+                    Visita il sito →
+                </a>
+            </div>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>© Antonio Rota 2026</p>
+    </footer>
+
 </body>
 </html>
