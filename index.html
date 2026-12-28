@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="it">
-<head>
+<head><script type='text/javascript' nonce='FSoS0905cpZcWWctk07mFg==' src='https://contribution.usercontent.google.com/3SzOVEXwzJDd8x0aF4NPGzvLKUK7kxDqtQFEIdVcn928as9AkOOhXGInr2tUicN9QCVng0Ds0tcKAWle68nPl4WlgHEMMN956qG0dBOsa44Xh61kIQJJlTSF_LTNPkVFGigYX7V6LkQepVIxmdkzQ_5258PYS6Z3s9kCcOkTtfoJYq3DXvqgC2jHgmoy0j7qTXlIKuu3opkETeDaPYORYvLQ2PYBjUdLNlkaGiDofdlivfAmmTXKAJwAVegsD4t5J0nZilPS2G0EX57gHE8VtA8sJRjE0c1oOJe8rbqrQz-lXp4c_r6Tjm_wNqHdVfeX2krrufPtx8qT1dfIqzxwEK8zf0Qsf6vQiZCqiOk7MqzE4r6W6uOQIDHgdEAR9CdPkUphpGl49KyDsPSHC_t9lt5Ioyz4ZpyWqgK9-SWlpKWtZ0v6KgTaJ1Dw7lKgKhlaoEV5lZerSvOdg5BOT4nnhdVhskAqhi1-3SPSAO9NPVNIGRuWK1LUIuSpH8pEhhOxH7Q0ayihvWb4E8rFXLjQUoZ3d--BLvsuFK8bQjX7l-j7hAECd4qRNoneXkKPpLy79OJVvO-3_8LLdrqT4wntDHOI9tOGYA4sX5pEO0EsnSJSfeOprCXM2U-Su36DtNpO5sn-k9doKrvk1ECwHz353hHdObt93IEBeYXjIXfV5VS212eAq_XDSzYxrfUsiQ-RgFd5gdbjNHYdkNcU'></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Antonio Rota — Progetti</title>
+    <meta name="description" content="App Android, giochi e strumenti web sviluppati da Antonio Rota.">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&family=Lexend:wght@300;400;500;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 
     <style>
         /* ── RESET ── */
@@ -22,29 +23,54 @@
         body {
             font-family: 'Inter', system-ui, sans-serif;
             background: #EDEEF2;
+            background-image: radial-gradient(#D5D8E2 1px, transparent 1px);
+            background-size: 24px 24px;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
+            color: #111827;
         }
 
         /* ── PAGE HEADER ── */
         .page-header {
             text-align: center;
-            padding: 5rem 1rem 3.5rem;
+            padding: 4.5rem 1rem 3rem;
         }
 
         .page-header h1 {
-            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            font-size: clamp(2rem, 4.5vw, 3rem);
             font-weight: 700;
             color: #111827;
-            letter-spacing: -0.5px;
+            letter-spacing: -0.7px;
         }
 
         .page-header p {
-            margin-top: 0.6rem;
-            font-size: 1rem;
-            color: #6B7280;
+            margin-top: 0.65rem;
+            font-size: 1.05rem;
+            color: #4B5563;
             font-weight: 400;
+        }
+
+        .header-stats {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1.25rem;
+            padding: 0.4rem 0.9rem;
+            background: #FFFFFF;
+            border: 1px solid #E5E7EB;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #374151;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        .header-stats .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #10B981;
         }
 
         /* ── STACK ── */
@@ -54,7 +80,7 @@
             flex-direction: column;
             gap: 1.75rem;
             padding: 0 2rem 5rem;
-            max-width: 860px;
+            max-width: 880px;
             margin: 0 auto;
             width: 100%;
         }
@@ -65,7 +91,7 @@
             border-radius: 22px;
             overflow: hidden;
             display: flex;
-            flex-direction: row;          /* header left, body right */
+            flex-direction: row;
             box-shadow: 0 4px 24px rgba(0, 0, 0, 0.09);
             transition: transform 0.22s ease, box-shadow 0.22s ease;
         }
@@ -78,15 +104,205 @@
         /* ── FOOTER ── */
         footer {
             text-align: center;
-            padding: 1.75rem 1rem;
-            font-size: 0.82rem;
-            color: #9CA3AF;
+            padding: 2rem 1rem 2.5rem;
+            font-size: 0.84rem;
+            color: #6B7280;
             letter-spacing: 0.2px;
+        }
+
+        footer a {
+            color: #4B5563;
+            text-decoration: none;
+            border-bottom: 1px dotted #9CA3AF;
+            transition: color 0.15s;
+        }
+
+        footer a:hover {
+            color: #111827;
         }
 
 
         /* ══════════════════════════════════════════════
-           CARD 1 — CALCOLO STRAORDINARIO
+           CARD 1 — FAMILY UNTIL Q4 (NEW!)
+        ══════════════════════════════════════════════ */
+        .card-familyq4 {
+            font-family: 'Inter', sans-serif;
+            background: #1B1730;
+            border: 2px solid #000000;
+            box-shadow: 0 8px 28px rgba(18, 15, 32, 0.28);
+        }
+
+        .card-familyq4 .card-header {
+            background: #120F20;
+            background-image: linear-gradient(160deg, rgba(18, 15, 32, 0.82) 0%, rgba(34, 29, 59, 0.92) 100%),
+                              url('https://r00kie7.github.io/FamilyQ4/img/feature.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 2rem 1.6rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.5rem;
+            min-width: 240px;
+            width: 240px;
+            flex-shrink: 0;
+            border-right: 3px solid #000000;
+        }
+
+        .card-familyq4 .card-badges {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .card-familyq4 .card-type {
+            font-family: 'Silkscreen', 'Roboto Mono', monospace;
+            font-size: 0.62rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            color: #F5C542;
+            text-transform: uppercase;
+        }
+
+        .card-familyq4 .badge-new {
+            font-family: 'Silkscreen', monospace;
+            font-size: 0.58rem;
+            font-weight: 700;
+            color: #1A1400;
+            background: #F5C542;
+            padding: 0.16rem 0.45rem;
+            border: 2px solid #000;
+            box-shadow: 2px 2px 0 #000;
+            text-transform: uppercase;
+        }
+
+        .card-familyq4 .card-title {
+            font-family: 'Silkscreen', monospace;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #FFFFFF;
+            line-height: 1.1;
+            text-shadow: 3px 3px 0 #000;
+        }
+
+        .card-familyq4 .card-title .q4-stamp {
+            display: inline-block;
+            margin-top: 0.3rem;
+            color: #D8443A;
+            border: 3px solid #D8443A;
+            padding: 0.02rem 0.45rem 0.08rem;
+            transform: rotate(-3deg);
+            font-size: 0.8em;
+            text-shadow: none;
+            background: rgba(18, 15, 32, 0.78);
+        }
+
+        .card-familyq4 .card-body {
+            padding: 1.6rem 1.8rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: #1B1730;
+        }
+
+        .card-familyq4 .card-description {
+            font-size: 0.92rem;
+            color: #ECE8F8;
+            line-height: 1.65;
+            flex: 1;
+        }
+
+        .card-familyq4 .card-description em {
+            color: #F5C542;
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        .card-familyq4 .card-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin: 1.1rem 0 1.25rem;
+        }
+
+        .card-familyq4 .tag {
+            font-family: 'Silkscreen', monospace;
+            font-size: 0.62rem;
+            font-weight: 400;
+            padding: 0.25rem 0.55rem;
+            border-radius: 4px;
+            background: #221D3B;
+            color: #A49CC4;
+            border: 1px solid #3A335E;
+            letter-spacing: 0.3px;
+        }
+
+        .card-familyq4 .tag-free {
+            color: #3FB97A;
+            border-color: rgba(63, 185, 122, 0.4);
+        }
+
+        .card-familyq4 .card-actions {
+            display: flex;
+            gap: 0.65rem;
+        }
+
+        .card-familyq4 .btn-play {
+            flex: 1;
+            background: #F5C542;
+            color: #1A1400;
+            border: 2.5px solid #000000;
+            box-shadow: 3px 3px 0 #000000;
+            padding: 0.7rem 0.9rem;
+            border-radius: 8px;
+            font-family: 'Silkscreen', 'Inter', monospace;
+            font-size: 0.76rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            transition: transform 0.12s, box-shadow 0.12s;
+        }
+
+        .card-familyq4 .btn-play:hover {
+            transform: translate(-1px, -1px);
+            box-shadow: 4px 4px 0 #000000;
+        }
+
+        .card-familyq4 .btn-site {
+            background: transparent;
+            color: #ECE8F8;
+            border: 2px solid #3A335E;
+            padding: 0.7rem 1rem;
+            border-radius: 8px;
+            font-family: 'Silkscreen', 'Inter', monospace;
+            font-size: 0.76rem;
+            font-weight: 400;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            transition: border-color 0.15s, color 0.15s;
+            white-space: nowrap;
+        }
+
+        .card-familyq4 .btn-site:hover {
+            border-color: #F5C542;
+            color: #F5C542;
+        }
+
+
+        /* ══════════════════════════════════════════════
+           CARD 2 — CALCOLO STRAORDINARIO
         ══════════════════════════════════════════════ */
         .card-calcolo {
             font-family: 'Inter', sans-serif;
@@ -100,8 +316,8 @@
             flex-direction: column;
             justify-content: center;
             gap: 0.5rem;
-            min-width: 230px;
-            width: 230px;
+            min-width: 240px;
+            width: 240px;
             flex-shrink: 0;
         }
 
@@ -214,95 +430,6 @@
 
 
         /* ══════════════════════════════════════════════
-           CARD 2 — ?????? (COMING SOON)
-        ══════════════════════════════════════════════ */
-        .card-coming {
-            font-family: 'Lexend', sans-serif;
-            background: #EAE7E2;
-        }
-
-        .card-coming .card-header {
-            background: linear-gradient(160deg, #1B2250 0%, #252B5E 100%);
-            padding: 2rem 1.6rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            gap: 0.55rem;
-            min-width: 230px;
-            width: 230px;
-            flex-shrink: 0;
-        }
-
-        .card-coming .card-icon {
-            font-size: 2rem;
-            line-height: 1;
-        }
-
-        .card-coming .card-title {
-            font-size: 1.6rem;
-            font-weight: 600;
-            color: #8BAFC4;
-            letter-spacing: 5px;
-            font-family: 'Lexend', sans-serif;
-        }
-
-        .card-coming .card-badge {
-            align-self: flex-start;
-            font-size: 0.65rem;
-            font-weight: 500;
-            color: #A8C5A0;
-            background: rgba(168, 197, 160, 0.15);
-            border: 1px solid rgba(168, 197, 160, 0.35);
-            padding: 0.22rem 0.65rem;
-            border-radius: 20px;
-            letter-spacing: 1.2px;
-            text-transform: uppercase;
-        }
-
-        .card-coming .card-body {
-            padding: 1.6rem 1.8rem;
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            background: #EAE7E2;
-        }
-
-        .card-coming .card-description {
-            font-size: 0.92rem;
-            font-weight: 400;
-            color: #5C6273;
-            line-height: 1.68;
-            flex: 1;
-        }
-
-        .card-coming .card-hint {
-            font-size: 0.77rem;
-            font-weight: 400;
-            color: #8E9196;
-            margin-top: 0.8rem;
-            font-style: italic;
-        }
-
-        .card-coming .btn-coming {
-            margin-top: 1.4rem;
-            width: 100%;
-            background: rgba(139, 175, 196, 0.5);
-            color: #2D3142;
-            border: none;
-            padding: 0.75rem 1rem;
-            border-radius: 11px;
-            font-family: 'Lexend', sans-serif;
-            font-size: 0.88rem;
-            font-weight: 600;
-            cursor: not-allowed;
-            text-align: center;
-            letter-spacing: 0.5px;
-            opacity: 0.75;
-        }
-
-
-        /* ══════════════════════════════════════════════
            CARD 3 — 0WEB
         ══════════════════════════════════════════════ */
         .card-0web {
@@ -319,8 +446,8 @@
             gap: 0.5rem;
             border-right: 1px solid #334155;
             border-bottom: none;
-            min-width: 230px;
-            width: 230px;
+            min-width: 240px;
+            width: 240px;
             flex-shrink: 0;
         }
 
@@ -395,20 +522,121 @@
         .card-0web .btn-visit:hover { background: #2563EB; }
 
 
+        /* ══════════════════════════════════════════════
+           CARD 4 — ?????? (COMING SOON)
+        ══════════════════════════════════════════════ */
+        .card-coming {
+            font-family: 'Lexend', sans-serif;
+            background: #EAE7E2;
+            border: 1.5px dashed #B8BDC9;
+            box-shadow: none;
+        }
+
+        .card-coming:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+        }
+
+        .card-coming .card-header {
+            background: linear-gradient(160deg, #1B2250 0%, #252B5E 100%);
+            padding: 2rem 1.6rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.55rem;
+            min-width: 240px;
+            width: 240px;
+            flex-shrink: 0;
+        }
+
+        .card-coming .card-icon {
+            font-size: 2rem;
+            line-height: 1;
+        }
+
+        .card-coming .card-title {
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: #8BAFC4;
+            letter-spacing: 5px;
+            font-family: 'Lexend', sans-serif;
+        }
+
+        .card-coming .card-badge {
+            align-self: flex-start;
+            font-size: 0.65rem;
+            font-weight: 500;
+            color: #A8C5A0;
+            background: rgba(168, 197, 160, 0.15);
+            border: 1px solid rgba(168, 197, 160, 0.35);
+            padding: 0.22rem 0.65rem;
+            border-radius: 20px;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+        }
+
+        .card-coming .card-body {
+            padding: 1.6rem 1.8rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: #EAE7E2;
+        }
+
+        .card-coming .card-description {
+            font-size: 0.92rem;
+            font-weight: 400;
+            color: #5C6273;
+            line-height: 1.68;
+            flex: 1;
+        }
+
+        .card-coming .card-hint {
+            font-size: 0.77rem;
+            font-weight: 400;
+            color: #8E9196;
+            margin-top: 0.8rem;
+            font-style: italic;
+        }
+
+        .card-coming .btn-coming {
+            margin-top: 1.4rem;
+            width: 100%;
+            background: rgba(139, 175, 196, 0.45);
+            color: #2D3142;
+            border: none;
+            padding: 0.75rem 1rem;
+            border-radius: 11px;
+            font-family: 'Lexend', sans-serif;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: not-allowed;
+            text-align: center;
+            letter-spacing: 0.5px;
+            opacity: 0.8;
+        }
+
+
         /* ── RESPONSIVE ── */
-        @media (max-width: 620px) {
+        @media (max-width: 640px) {
             .page-header { padding: 3rem 1rem 2rem; }
             .cards-grid  { gap: 1.25rem; padding: 0 1rem 3.5rem; }
 
-            /* stack vertically on mobile */
             .card { flex-direction: column; }
 
-            .card-calcolo .card-header,
-            .card-coming  .card-header,
-            .card-0web    .card-header {
+            .card-familyq4 .card-header,
+            .card-calcolo  .card-header,
+            .card-coming   .card-header,
+            .card-0web     .card-header {
                 width: 100%;
                 min-width: unset;
                 padding: 1.5rem 1.4rem 1.3rem;
+            }
+
+            .card-familyq4 .card-header {
+                border-right: none;
+                border-bottom: 3px solid #000000;
             }
 
             .card-0web .card-header {
@@ -416,13 +644,15 @@
                 border-bottom: 1px solid #334155;
             }
 
-            .card-calcolo .card-body,
-            .card-coming  .card-body,
-            .card-0web    .card-body {
+            .card-familyq4 .card-body,
+            .card-calcolo  .card-body,
+            .card-coming   .card-body,
+            .card-0web     .card-body {
                 padding: 1.3rem 1.4rem 1.5rem;
             }
 
-            .card-calcolo .card-actions { flex-direction: column; }
+            .card-familyq4 .card-actions,
+            .card-calcolo  .card-actions { flex-direction: column; }
         }
     </style>
 </head>
@@ -430,12 +660,51 @@
 
     <header class="page-header">
         <h1>I Miei Progetti</h1>
-        <p>App e siti web sviluppati da Antonio Rota</p>
+        <p>App, giochi e siti web sviluppati da Antonio Rota</p>
+        <div class="header-stats">
+            <span class="dot" aria-hidden="true"></span>
+            <span>3 progetti pubblicati · 1 in arrivo</span>
+        </div>
     </header>
 
     <main class="cards-grid">
 
-        <!-- ══════ CARD 1 — CALCOLO STRAORDINARIO ══════ -->
+        <!-- ══════ CARD 1 — FAMILY UNTIL Q4 ══════ -->
+        <article class="card card-familyq4">
+            <div class="card-header">
+                <div class="card-badges">
+                    <span class="card-type">Android Game</span>
+                    <span class="badge-new">Nuovo</span>
+                </div>
+                <h2 class="card-title">FAMILY<br><span class="q4-stamp">UNTIL Q4</span></h2>
+            </div>
+            <div class="card-body">
+                <p class="card-description">
+                    Licenzia, menti, fai carriera. Si gioca meglio in orario d'ufficio.
+                    Sei il nuovo Tagliatore di Teste della Fessacchiotti Global Inc., l'azienda dove
+                    <em>siamo tutti una famiglia</em> — almeno fino al quarto trimestre.
+                    Gioco satirico in pixel art: gratis, senza pubblicità e senza raccolta dati.
+                </p>
+                <div class="card-tags">
+                    <span class="tag tag-free">Gratis</span>
+                    <span class="tag">Pixel Art</span>
+                    <span class="tag">12 Finali</span>
+                    <span class="tag">Offline</span>
+                </div>
+                <div class="card-actions">
+                    <a href="https://play.google.com/store/apps/details?id=it.antoniorota.familyuntilq4&amp;hl=it"
+                       target="_blank" rel="noopener noreferrer" class="btn-play">
+                        ▶&nbsp;Google Play
+                    </a>
+                    <a href="https://r00kie7.github.io/FamilyQ4/"
+                       target="_blank" rel="noopener noreferrer" class="btn-site">
+                        🌐&nbsp;Sito
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <!-- ══════ CARD 2 — CALCOLO STRAORDINARIO ══════ -->
         <article class="card card-calcolo">
             <div class="card-header">
                 <span class="card-icon">⏱️</span>
@@ -465,23 +734,6 @@
             </div>
         </article>
 
-        <!-- ══════ CARD 2 — ?????? COMING SOON ══════ -->
-        <article class="card card-coming">
-            <div class="card-header">
-                <span class="card-icon">🔭</span>
-                <h2 class="card-title">??????</h2>
-                <span class="card-badge">In arrivo</span>
-            </div>
-            <div class="card-body">
-                <p class="card-description">
-                    Qualcosa di nuovo sta arrivando. Questa app è attualmente in fase di sviluppo
-                    e sarà pubblicata a breve. Resta aggiornato per scoprire di cosa si tratta!
-                </p>
-                <p class="card-hint">Dettagli rivelati prossimamente…</p>
-                <button class="btn-coming" disabled>Coming Soon</button>
-            </div>
-        </article>
-
         <!-- ══════ CARD 3 — 0WEB ══════ -->
         <article class="card card-0web">
             <div class="card-header">
@@ -508,10 +760,27 @@
             </div>
         </article>
 
+        <!-- ══════ CARD 4 — ?????? COMING SOON ══════ -->
+        <article class="card card-coming">
+            <div class="card-header">
+                <span class="card-icon">🔭</span>
+                <h2 class="card-title">??????</h2>
+                <span class="card-badge">In arrivo</span>
+            </div>
+            <div class="card-body">
+                <p class="card-description">
+                    Qualcosa di nuovo sta arrivando. Questa app è attualmente in fase di sviluppo
+                    e sarà pubblicata a breve. Resta aggiornato per scoprire di cosa si tratta!
+                </p>
+                <p class="card-hint">Dettagli rivelati prossimamente…</p>
+                <button class="btn-coming" disabled>Coming Soon</button>
+            </div>
+        </article>
+
     </main>
 
     <footer>
-        <p>© Antonio Rota 2026</p>
+        <p>© Antonio Rota 2026 · <a href="mailto:appdevmond@gmail.com">Contatti</a></p>
     </footer>
 
 </body>
